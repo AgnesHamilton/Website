@@ -7,6 +7,8 @@ address: "3021 NE Broadway St., Portland, OR 97232"
 summary: "Anatomy Tattoo is hosting a cozy Winter Market on Saturday, December 12, from 6–10 p.m., with local vendors, music, festive drinks and snacks, plus flash tattoos by Jazz Stahr."
 event_url: "https://anatomytattoo.com/holiday-market/"
 organizer: "Anatomy Tattoo"
+image: "/images/events/anatomy-tattoo-winter-market-2026.jpg"
+image_alt: "Original Anatomy Tattoo Winter Market flyer for December 12, with photos from local Portland vendors"
 published: true
 ---
 
